@@ -29,18 +29,6 @@ Tools & Technologies
 - DAX
 - Power Query
 
-
-Dashboard Preview
-
-Accident Overview
-
-
-Geographic and Time Analysis
-
-
-Risk and Severity Analysis
-
-
 Key Objectives
 - Analyze accident trends and severity.
 - Identify geographic accident hotspots.
