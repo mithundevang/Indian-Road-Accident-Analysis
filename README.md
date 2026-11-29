@@ -6,6 +6,7 @@ An interactive Power BI dashboard analyzing road accident data in India to explo
  Dashboard Pages
 
  Accident Overview
+ Page1.png.png
 - Total accidents, casualties, fatal accidents, vehicles involved, and average risk score.
 - Accident severity breakdown.
 - Monthly accident trends.
